@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 12984117,
       "digest": "sha256:51ecd94db5fe05554488c8d5bdb8ac0c98bcb85068914eaf1d9aba29d1ee2f62",
-      "download_count": 253,
+      "download_count": 449,
       "created_at": "2026-12-07T16:01:25Z",
       "updated_at": "2026-12-07T16:01:28Z",
       "browser_download_url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_darwin_amd64.zip"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 12061517,
       "digest": "sha256:f812cfa792abbefbd66aca1296e3b971afe6e980e0628bc89a5b046d41e9ca8b",
-      "download_count": 354,
+      "download_count": 622,
       "created_at": "2026-12-07T16:01:25Z",
       "updated_at": "2026-12-07T16:01:28Z",
       "browser_download_url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_darwin_arm64.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 12189795,
       "digest": "sha256:7ad7c9e89847709d479e80cb3ae551891007a2e880de7956817b1a9726b6235f",
-      "download_count": 45,
+      "download_count": 55,
       "created_at": "2026-12-07T16:01:24Z",
       "updated_at": "2026-12-07T16:01:28Z",
       "browser_download_url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_freebsd_386.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 12674292,
       "digest": "sha256:602514fafae41ca577ee07b46ae4d5d0e021bd545eb4f45aa066e6c1d2c419dd",
-      "download_count": 103,
+      "download_count": 146,
       "created_at": "2026-12-07T16:01:24Z",
       "updated_at": "2026-12-07T16:01:28Z",
       "browser_download_url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_freebsd_amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 11493519,
       "digest": "sha256:73e0ce0398291982b662563500863af1657fda0f0f5798e0755950659382619c",
-      "download_count": 48,
+      "download_count": 67,
       "created_at": "2026-12-07T16:01:24Z",
       "updated_at": "2026-12-07T16:01:28Z",
       "browser_download_url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_freebsd_arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 12310347,
       "digest": "sha256:0fd6ba8d680ef96ce722cb8a5131ca0cba5ad4201e87bd9a97ecb3743851ee7b",
-      "download_count": 41,
+      "download_count": 49,
       "created_at": "2026-12-07T16:01:25Z",
       "updated_at": "2026-12-07T16:01:28Z",
       "browser_download_url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_freebsd_armv5.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 12065366,
       "digest": "sha256:a6b8c8f922f3beaff7062cc7370b2ff8cb19bf0c3abfd6a495ee46c903d75d6c",
-      "download_count": 40,
+      "download_count": 50,
       "created_at": "2026-12-07T16:01:25Z",
       "updated_at": "2026-12-07T16:01:28Z",
       "browser_download_url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_freebsd_armv6.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 12031490,
       "digest": "sha256:60bb31b10d86c1ad133d614d7f1ff2f710eaa064c8237195054c24907c9a3ed7",
-      "download_count": 47,
+      "download_count": 58,
       "created_at": "2026-12-07T16:01:25Z",
       "updated_at": "2026-12-07T16:01:28Z",
       "browser_download_url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_freebsd_armv7.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 1742935,
       "digest": "sha256:aac615d53d86b821038937614b1746193fb1e7a92eb1a11943580476d9a16c92",
-      "download_count": 559,
+      "download_count": 1201,
       "created_at": "2026-12-07T16:01:24Z",
       "updated_at": "2026-12-07T16:01:25Z",
       "browser_download_url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_frontend.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 12416456,
       "digest": "sha256:c8304da5d6485d44a7ebd5a494f86ec26320a9c3dd2d80a7b28cf43b4c36aa10",
-      "download_count": 90,
+      "download_count": 130,
       "created_at": "2026-12-07T16:01:24Z",
       "updated_at": "2026-12-07T16:01:28Z",
       "browser_download_url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_linux_386.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 12908374,
       "digest": "sha256:65272303eebdbf85f12a752e3c6e779c2761aa77f98ee03f9ff20134314fec2c",
-      "download_count": 4798,
+      "download_count": 9393,
       "created_at": "2026-12-07T16:01:25Z",
       "updated_at": "2026-12-07T16:01:28Z",
       "browser_download_url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_linux_amd64.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 11703993,
       "digest": "sha256:811d8c8a0ef66cc2950b98b0becf62d2f065b0306d2d8b5fba4f60c763ea0835",
-      "download_count": 1920,
+      "download_count": 3628,
       "created_at": "2026-12-07T16:01:25Z",
       "updated_at": "2026-12-07T16:01:28Z",
       "browser_download_url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_linux_arm64.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 12523514,
       "digest": "sha256:1abc10be08693aa5b69afd800317c1e0a398a0abbd57a369e857660db4bea0fe",
-      "download_count": 60,
+      "download_count": 84,
       "created_at": "2026-12-07T16:01:24Z",
       "updated_at": "2026-12-07T16:01:28Z",
       "browser_download_url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_linux_armv5.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 12278698,
       "digest": "sha256:42791c28c3ae323b45369bd5b4fc3193477d9b563294409e60d9e50f29571918",
-      "download_count": 64,
+      "download_count": 87,
       "created_at": "2026-12-07T16:01:25Z",
       "updated_at": "2026-12-07T16:01:28Z",
       "browser_download_url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_linux_armv6.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 12242909,
       "digest": "sha256:4b201f55f605b628f0e6a0d212fdafe34bc4fcf1a366fd67820a7c1823e331d2",
-      "download_count": 1740,
+      "download_count": 3678,
       "created_at": "2026-12-07T16:01:24Z",
       "updated_at": "2026-12-07T16:01:28Z",
       "browser_download_url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_linux_armv7.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 11361548,
       "digest": "sha256:875d493a171e0fbfca5453073da81b8d84c86cc44db77284b9371e9a52e8acc7",
-      "download_count": 36,
+      "download_count": 43,
       "created_at": "2026-12-07T16:01:24Z",
       "updated_at": "2026-12-07T16:01:28Z",
       "browser_download_url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_linux_mips64le_softfloat.tar.gz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 11461807,
       "digest": "sha256:a1d30c748c0521cfa30d7e48db39cf1ddba0c6c53e3c17d3b77cdf3e225da2fc",
-      "download_count": 37,
+      "download_count": 45,
       "created_at": "2026-12-07T16:01:24Z",
       "updated_at": "2026-12-07T16:01:28Z",
       "browser_download_url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_linux_mips64_softfloat.tar.gz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 11868869,
       "digest": "sha256:885c125f7de834e4cfe2f0c647c69d7c9c064d9c3d51ee3c2b5acec052616062",
-      "download_count": 7623,
+      "download_count": 14055,
       "created_at": "2026-12-07T16:01:25Z",
       "updated_at": "2026-12-07T16:01:28Z",
       "browser_download_url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_linux_mipsle_softfloat.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 11958684,
       "digest": "sha256:fb411c158be0ccebb9031b82c550aa9d486444ca69e1fb6e0459e841b7bf5558",
-      "download_count": 54,
+      "download_count": 68,
       "created_at": "2026-12-07T16:01:25Z",
       "updated_at": "2026-12-07T16:01:28Z",
       "browser_download_url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_linux_mips_softfloat.tar.gz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 11856628,
       "digest": "sha256:6034c09949fdcdf7560483346f94db728338ec86b6e0713bdab84158295b9628",
-      "download_count": 41,
+      "download_count": 51,
       "created_at": "2026-12-07T16:01:24Z",
       "updated_at": "2026-12-07T16:01:28Z",
       "browser_download_url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_linux_ppc64le.tar.gz"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 12130751,
       "digest": "sha256:481e0724f1bef32cf4b6b92799270157fbc208bc106393b6b073e3eeb5c2f1dd",
-      "download_count": 44,
+      "download_count": 54,
       "created_at": "2026-12-07T16:01:24Z",
       "updated_at": "2026-12-07T16:01:28Z",
       "browser_download_url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_linux_riscv64.tar.gz"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 12659550,
       "digest": "sha256:b87a6b35edc7e964006eea970381b1d423462a0f1e909d714604bda498428896",
-      "download_count": 43,
+      "download_count": 60,
       "created_at": "2026-12-07T16:01:24Z",
       "updated_at": "2026-12-07T16:01:28Z",
       "browser_download_url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_openbsd_amd64.tar.gz"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 11481311,
       "digest": "sha256:21461b95ea318b7ade9c51a4301f11e6e630be8e7bfa7becd39890a53afa8dab",
-      "download_count": 34,
+      "download_count": 41,
       "created_at": "2026-12-07T16:01:24Z",
       "updated_at": "2026-12-07T16:01:28Z",
       "browser_download_url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_openbsd_arm64.tar.gz"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 11797014,
       "digest": "sha256:6c2525c05c40a588d97144ab82e520b214efc0eb8cc96ea418e36ba0b5586bd4",
-      "download_count": 165,
+      "download_count": 233,
       "created_at": "2026-12-07T16:01:25Z",
       "updated_at": "2026-12-07T16:01:28Z",
       "browser_download_url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_windows_386.zip"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 12039315,
       "digest": "sha256:3ebb7126f159271870586c591a5506225f9e3aeea933b3b9a21f0a00cf13c04a",
-      "download_count": 1326,
+      "download_count": 2381,
       "created_at": "2026-12-07T16:01:24Z",
       "updated_at": "2026-12-07T16:01:28Z",
       "browser_download_url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_windows_amd64.zip"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 10818516,
       "digest": "sha256:e5d19389b3399818532b2cf3aa3aaea28888594fc563bd564f5ca06d889634c9",
-      "download_count": 104,
+      "download_count": 172,
       "created_at": "2026-12-07T16:01:25Z",
       "updated_at": "2026-12-07T16:01:28Z",
       "browser_download_url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_windows_arm64.zip"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 2622,
       "digest": "sha256:02527874affc68ce07b1833c1eddae397542f1deff6a7ea25cbf0e76305e1e15",
-      "download_count": 2250,
+      "download_count": 4331,
       "created_at": "2026-12-07T16:01:24Z",
       "updated_at": "2026-12-07T16:01:25Z",
       "browser_download_url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/checksums.txt"
@@ -1014,8 +1014,8 @@
   "body": "Dealing with panic attacks is bad enough in real life.  You certainly don’t need any panic in your AdGuard Home, that’s why we fixed an easily triggered panic vulnerability and added robust defenses against similar issues.  No more panic, stay calm and filter traffic! 🙅‍♀️\r\n\r\n## Acknowledgements\r\n\r\nA special thanks to @DicksonWu654 for reporting the vulnerability, @olsh for the contribution, our community moderators team, as well as to everyone who filed and inspected issues, added translations, and helped us test this release!\r\n\r\n## Full changelog\r\n\r\nSee also the [v1.0.2 GitHub milestone][ms-v1.0.2].\r\n\r\n### Security\r\n\r\n- Fixed potential panics and added a more robust defence against them.\r\n\r\n  This is [GHSA-8xv2-p3c9-j63f]. We thank @DicksonWu654 for reporting this security issue.\r\n\r\n### Fixed\r\n\r\n- Request statistics in parallel mode, when receiving a `SERVFAIL` response.\r\n\r\n- HTTPS upstreams leaving the TLS handshake timeout unset.\r\n\r\n[GHSA-8xv2-p3c9-j63f]: https://github.com/AdguardTeam/golibs/security/advisories/GHSA-8xv2-p3c9-j63f\r\n[ms-v1.0.2]:           https://github.com/AdguardTeam/AdGuardHome/milestone/118?closed=1",
   "reactions": {
     "url": "https://api.github.com/repos/AdguardTeam/AdGuardHome/releases/472546556/reactions",
-    "total_count": 65,
-    "+1": 33,
+    "total_count": 67,
+    "+1": 35,
     "-1": 0,
     "laugh": 0,
     "hooray": 6,
